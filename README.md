@@ -5,11 +5,13 @@ Politecnico di Torino · DIMEAS / CARS · Turin, Italy
 
 I develop intelligent energy management and control strategies for electric, hybrid and fuel-cell vehicles, combining physics-based modelling, reinforcement learning and real-time hardware-in-the-loop (HIL) validation.
 
+[Academic website](https://drengrmuhammadasif.github.io) · [ORCID](https://orcid.org/0009-0009-7713-8343)
+
 ## Featured research
 
 | Research project | Publication |
 |---|---|
-| [Imitation-guided, model-based SAC energy management](https://github.com/DrEngrmuhammadasif/imitation-guided-model-based-sac-ems) — battery, supercapacitor and fuel-cell power allocation for an electric city bus | [Transportation Engineering (2026)](https://doi.org/10.1016/j.treng.2026.100477) |
+| [Imitation-guided, model-based SAC energy management](https://github.com/DrEngrmuhammadasif/imitation-guided-model-based-sac-ems) — battery, supercapacitor and fuel-cell power allocation for an electric city bus | [Transportation Engineering (2027 issue)](https://doi.org/10.1016/j.treng.2026.100477) |
 | [Constraint-driven EV HIL validation](https://github.com/DrEngrmuhammadasif/constraint-driven-ev-hil) — torque and speed waveform preservation on reduced-power test platforms | [ASME IDETC-CIE 2026](https://doi.org/10.1115/DETC2026-193784) |
 | [ANFIS hybrid energy management](https://github.com/DrEngrmuhammadasif/anfis-hybrid-energy-management) — intelligent supervisory control under heavy-duty vehicle payload variation | [ASME IDETC-CIE 2025](https://doi.org/10.1115/DETC2025-168304) |
 
